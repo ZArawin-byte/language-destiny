@@ -3,6 +3,8 @@
 > **Not a skills test. A mirror.**
 > A personality-driven quiz that finds the language that was already written in who you are.
 
+**[Try it live →](https://zarawin-byte.github.io/language-destiny/)**
+
 ![Language Destiny](https://img.shields.io/badge/Languages-7-gold) ![HTML](https://img.shields.io/badge/Built%20with-HTML%2FCSS%2FJS-orange) ![No frameworks](https://img.shields.io/badge/Dependencies-None-green)
 
 ---
