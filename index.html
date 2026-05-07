@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover which language was made for your personality. A quiz that reads who you are — not what you already know." />
+  <meta property="og:title" content="Language Destiny — Find Your Language" />
+  <meta property="og:description" content="Not a skills test. A mirror. Find the language that was already written in who you are." />
+  <meta property="og:type" content="website" />
+  <title>Language Destiny</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LANDING ░░ -->
+  <section id="landing">
+    <div class="grain"></div>
+    <nav>
+      <div class="logo">LD</div>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-eyebrow">Language Destiny</div>
+      <h1 class="hero-title">
+        Which language<br />
+        <em>was written</em><br />
+        for you?
+      </h1>
+      <p class="hero-sub">
+        Not a skills test. Not a difficulty ranking.<br />
+        A quiz that reads your personality and finds the language<br />
+        that was already living inside who you are.
+      </p>
+      <button class="btn-primary" id="startBtn">Find My Language →</button>
+      <div class="hero-langs">
+        <span>Arabic</span><span>·</span>
+        <span>Mandarin</span><span>·</span>
+        <span>Japanese</span><span>·</span>
+        <span>Spanish</span><span>·</span>
+        <span>French</span><span>·</span>
+        <span>Portuguese</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">scroll</div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-label">About This Project</div>
+        <h2 class="about-title">Why this exists</h2>
+      </div>
+      <div class="about-right">
+        <p>Most language quizzes ask the wrong questions — "do you like grammar?" or "how much time do you have?" They treat language learning like a product comparison.</p>
+        <p>But the truth is: the language you <em>stick with</em> is the one that resonates with who you actually are. Your rhythms, your relationship with discomfort, how you connect with people, what pulls you emotionally.</p>
+        <p>This quiz asks those questions instead. It doesn't know what you already know. It reads who you are — and finds the language that fits that person.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">12</div>
+            <div class="stat-label">Questions</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">6</div>
+            <div class="stat-label">Languages</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Personality types</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ QUIZ ░░ -->
+  <section id="quiz-section" style="display:none;">
+    <div class="quiz-inner">
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="progress-label" id="progressLabel">1 / 12</div>
+      </div>
+      <div id="questionContainer"></div>
+    </div>
+  </section>
+
+  <!-- ░░ RESULT ░░ -->
+  <section id="result-section" style="display:none;">
+    <div class="grain"></div>
+    <div class="result-inner" id="resultInner"></div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Language Destiny</div>
+      <p class="footer-copy">Built with curiosity. Open source on <a href="https://github.com" target="_blank">GitHub</a>.</p>
+    </div>
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
