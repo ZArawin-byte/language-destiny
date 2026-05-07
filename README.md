@@ -3,7 +3,7 @@
 > **Not a skills test. A mirror.**
 > A personality-driven quiz that finds the language that was already written in who you are.
 
-![Language Destiny](https://img.shields.io/badge/Languages-6-gold) ![HTML](https://img.shields.io/badge/Built%20with-HTML%2FCSS%2FJS-orange) ![No frameworks](https://img.shields.io/badge/Dependencies-None-green)
+![Language Destiny](https://img.shields.io/badge/Languages-7-gold) ![HTML](https://img.shields.io/badge/Built%20with-HTML%2FCSS%2FJS-orange) ![No frameworks](https://img.shields.io/badge/Dependencies-None-green)
 
 ---
 
@@ -13,10 +13,11 @@ Most language quizzes ask the wrong questions — *"do you like grammar?"* or *"
 
 Language Destiny asks different ones. It reads your personality — your mornings, your relationship with discomfort, how you connect with people, what keeps you going when things are hard — and finds the language that fits that person.
 
-**6 languages covered:**
+**7 languages covered:**
 - 🕌 Arabic — *The Language of Soul & Connection*
 - 字 Mandarin — *The Language of Precision & Pattern*
 - あ Japanese — *The Language of Depth & Beauty*
+- 한 Korean — *The Language of Logic & Longing*
 - Ñ Spanish — *The Language of Joy & Expression*
 - é French — *The Language of Thought & Refinement*
 - ç Portuguese — *The Language of Warmth & Feeling*

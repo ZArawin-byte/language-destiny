@@ -16,7 +16,7 @@ const questions = [
       {
         main: "I close it — but I'm back tomorrow, quietly determined.",
         hint: "Rest is part of the work.",
-        scores: { zh: 2, ja: 2, fr: 1 }
+        scores: { zh: 2, ja: 2, ko: 1, fr: 1 }
       },
       {
         main: "I get frustrated but try one more angle before sleeping.",
@@ -31,7 +31,7 @@ const questions = [
       {
         main: "I sit with the confusion. Understanding will come.",
         hint: "I trust the process more than the timeline.",
-        scores: { ja: 3, fr: 2, zh: 1 }
+        scores: { ja: 3, fr: 2, ko: 2, zh: 1 }
       }
     ]
   },
@@ -42,7 +42,7 @@ const questions = [
       {
         main: "Quiet. Something warm to drink. Stillness before the world.",
         hint: "Silence feels necessary, not empty.",
-        scores: { ja: 2, zh: 2, fr: 1 }
+        scores: { ja: 2, zh: 2, ko: 2, fr: 1 }
       },
       {
         main: "Music or a podcast immediately. Noise is my comfort.",
@@ -52,7 +52,7 @@ const questions = [
       {
         main: "Intentional. I plan my day, move through it with purpose.",
         hint: "Structure gives me energy.",
-        scores: { zh: 2, ja: 1, fr: 1 }
+        scores: { zh: 2, ko: 1, ja: 1, fr: 1 }
       },
       {
         main: "Chaotic and warm — coffee, messages, whatever happens.",
@@ -68,7 +68,7 @@ const questions = [
       {
         main: "The food. I want to eat exactly what locals eat and understand why.",
         hint: "A culture lives in its flavors.",
-        scores: { zh: 2, ja: 2, es: 1, pt: 1 }
+        scores: { zh: 2, ja: 2, ko: 2, es: 1, pt: 1 }
       },
       {
         main: "The chaos and the people. Markets, noise, conversations.",
@@ -83,7 +83,7 @@ const questions = [
       {
         main: "The aesthetic. Architecture, art, how things are composed.",
         hint: "I process the world visually.",
-        scores: { ja: 2, fr: 3, zh: 1 }
+        scores: { fr: 3, ja: 2, ko: 1, zh: 1 }
       }
     ]
   },
@@ -94,7 +94,7 @@ const questions = [
       {
         main: "I sit with it quietly. Change happens slowly, internally.",
         hint: "I transform in private.",
-        scores: { ja: 3, zh: 2, fr: 1 }
+        scores: { ja: 3, zh: 2, ko: 1, fr: 1 }
       },
       {
         main: "I want to talk it through. Processing out loud is how I understand.",
@@ -104,7 +104,7 @@ const questions = [
       {
         main: "I research obsessively. I need to understand all angles first.",
         hint: "Knowledge makes the unfamiliar safe.",
-        scores: { zh: 2, fr: 2, ja: 1 }
+        scores: { zh: 2, fr: 2, ko: 2, ja: 1 }
       },
       {
         main: "I lean in. Discomfort usually means I'm on the right path.",
@@ -120,7 +120,7 @@ const questions = [
       {
         main: "I have a few deep relationships. Quality over quantity, always.",
         hint: "I invest deeply in the few.",
-        scores: { ja: 3, fr: 2, zh: 1 }
+        scores: { ja: 3, fr: 2, ko: 1, zh: 1 }
       },
       {
         main: "I love people — new friends, wide circles, energy from others.",
@@ -130,7 +130,7 @@ const questions = [
       {
         main: "A mix — I'm social but need real alone time to reset.",
         hint: "Ambivert is the most accurate word.",
-        scores: { zh: 2, fr: 2, pt: 1 }
+        scores: { zh: 2, fr: 2, ko: 1, pt: 1 }
       },
       {
         main: "I connect deeply through ideas — intellectual intimacy.",
@@ -151,7 +151,7 @@ const questions = [
       {
         main: "Seeing tiny proof of progress, even if it's slow.",
         hint: "Evidence keeps me in motion.",
-        scores: { zh: 2, ja: 2, fr: 1 }
+        scores: { zh: 2, ja: 2, ko: 2, fr: 1 }
       },
       {
         main: "The vision of who I'll be when I've mastered it.",
@@ -172,7 +172,7 @@ const questions = [
       {
         main: "Characters feel like unlocking a code — I'm drawn to that.",
         hint: "Visual pattern systems excite me.",
-        scores: { zh: 3, ja: 2 }
+        scores: { zh: 3, ko: 3, ja: 2 }
       },
       {
         main: "A flowing new script feels romantic, almost poetic.",
@@ -187,7 +187,7 @@ const questions = [
       {
         main: "Intimidating but thrilling — that tension is exactly why I'd try.",
         hint: "Fear and excitement feel the same to me.",
-        scores: { ja: 2, zh: 1, ar: 1 }
+        scores: { ja: 2, ko: 1, zh: 1, ar: 1 }
       }
     ]
   },
@@ -198,7 +198,7 @@ const questions = [
       {
         main: "Note apps, trackers, organised lists of things.",
         hint: "I like my thoughts stored somewhere.",
-        scores: { zh: 2, ja: 2, fr: 1 }
+        scores: { zh: 2, ja: 2, ko: 1, fr: 1 }
       },
       {
         main: "Social apps, messaging threads, content — I stay connected.",
@@ -213,7 +213,7 @@ const questions = [
       {
         main: "Design, art, aesthetic curation — visuals and inspiration.",
         hint: "I collect beautiful things.",
-        scores: { ja: 2, fr: 3, zh: 1 }
+        scores: { fr: 3, ja: 2, ko: 1, zh: 1 }
       }
     ]
   },
@@ -224,7 +224,7 @@ const questions = [
       {
         main: "I deflect or keep it brief — gratitude but understated.",
         hint: "I'm not comfortable with effusiveness.",
-        scores: { ja: 3, zh: 2, fr: 1 }
+        scores: { ja: 3, zh: 2, ko: 1, fr: 1 }
       },
       {
         main: "I receive it warmly and give one back — connection matters.",
@@ -234,7 +234,7 @@ const questions = [
       {
         main: "I feel it deeply but might not show it fully.",
         hint: "Internal and external rarely match.",
-        scores: { fr: 2, zh: 2, ja: 1 }
+        scores: { fr: 2, zh: 2, ko: 2, ja: 1 }
       },
       {
         main: "I light up. I express freely — I love the emotional exchange.",
@@ -250,7 +250,7 @@ const questions = [
       {
         main: "Documentaries, history, deep-dive analyses.",
         hint: "I want to understand how things work.",
-        scores: { ar: 1, zh: 2, fr: 2, ja: 1 }
+        scores: { zh: 2, fr: 2, ar: 1, ja: 1, ko: 1 }
       },
       {
         main: "Music, dance, food content — sensory joy.",
@@ -265,7 +265,7 @@ const questions = [
       {
         main: "Real people — storytelling, podcasts, human experiences.",
         hint: "I'm endlessly interested in human lives.",
-        scores: { ar: 2, pt: 2, es: 1 }
+        scores: { ar: 2, pt: 2, es: 1, ko: 1 }
       }
     ]
   },
@@ -302,6 +302,11 @@ const questions = [
         main: "Lisbon, São Paulo, Rio — fado, bossa nova, warmth.",
         hint: "Portuguese has a beauty I can't explain.",
         scores: { pt: 2 }
+      },
+      {
+        main: "Seoul or Busan — neon, mountains, hangang nights, the pulse of it all.",
+        hint: "Korean culture pulls something specific in me.",
+        scores: { ko: 2 }
       }
     ]
   },
@@ -312,7 +317,7 @@ const questions = [
       {
         main: "Building a life inside the language — shows, books, embarrassing myself.",
         hint: "Immersion is the only way I know.",
-        scores: { ar: 1, es: 1, pt: 1, ja: 1, zh: 1, fr: 1 }
+        scores: { ar: 1, es: 1, pt: 1, ja: 1, zh: 1, fr: 1, ko: 1 }
       },
       {
         main: "Finding a language partner. I need real humans to grow.",
@@ -327,7 +332,7 @@ const questions = [
       {
         main: "Still here. Still going. That's all I know how to do.",
         hint: "Consistency is my superpower.",
-        scores: { ja: 2, ar: 2, zh: 1 }
+        scores: { ja: 2, ar: 2, ko: 1, zh: 1 }
       }
     ]
   }
@@ -513,16 +518,46 @@ const languages = {
       { icon: '👥', name: 'iTalki', desc: 'Native Brazilian and European Portuguese tutors', url: 'https://www.italki.com/teachers/portuguese' }
     ],
     twist: `Here's the thing about Portuguese that nobody warns you: it will give you language for the feelings you've always had but couldn't say out loud. <em>Saudade</em>. <em>Desenrascanço</em> (the art of improvising brilliantly when everything falls apart). <em>Cafuné</em> (running your fingers through someone's hair with tenderness). These aren't just vocabulary. They're proof that a language can see you. And when a language sees you — really sees you — you don't quit. You go deeper. And deeper is exactly where fluency lives.`
+  },
+
+  ko: {
+    key: 'ko',
+    name: 'Korean',
+    symbol: '한',
+    accent: '#a06fb4',
+    glow: 'rgba(160,111,180,0.1)',
+    tagline: 'The Language of Logic & Longing',
+    intro: `You hold contradictions well. You can be deeply systematic and deeply emotional in the same breath, and you don't experience that as a contradiction. Korean chose you because it's a language built on exactly that duality — a writing system designed to be perfectly learnable, layered over a culture that has built words for feelings most languages don't admit exist.`,
+    why: `Korean is one of the most thoughtfully designed languages on earth. Hangul, the writing system, was invented in 1443 specifically to be learnable in a day — and that's not exaggeration. The grammar is patterned, the sound system consistent, the verb conjugations follow a logic you can map. But Korean culture is also where you find <em>jeong</em> (an attachment so deep it transcends categories), <em>han</em> (a long, unresolved collective longing), and <em>nunchi</em> (the social skill of reading what isn't said). For someone with a patterned mind and emotional depth, Korean fits like nothing else.`,
+    traits: [
+      { icon: '🔍', name: 'Systematic Mind', desc: 'You like systems that work. Hangul is the most well-designed writing system you\'ll ever meet.' },
+      { icon: '🌗', name: 'Emotional Range', desc: 'You feel the small and the deep. Korean has vocabulary for both.' },
+      { icon: '🎭', name: 'Social Awareness', desc: 'You read rooms instinctively. Korean grammar literally encodes that skill.' },
+      { icon: '⚡', name: 'Cultural Curiosity', desc: 'You\'re drawn to where the cultural energy is. Korean has been at the center of it for years.' }
+    ],
+    life: [
+      { emoji: '📺', text: '<strong>K-dramas open up</strong>. First you catch a phrase. Then a feeling. Then a whole scene. The emotional vocabulary you didn\'t have starts arriving.' },
+      { emoji: '✏️', text: '<strong>You learn Hangul in a weekend</strong> — and it clicks. After that, every Korean sign and lyric becomes a tiny win.' },
+      { emoji: '🎵', text: '<strong>Music changes</strong>. K-pop lyrics start to make sense. Older songs, indie, hip-hop, ballads — you find your way into a whole musical world.' },
+      { emoji: '✈️', text: '<strong>Seoul, when you go</strong>, will hit different. You\'ll order food, ask directions, exchange a small joke — and that\'s the moment everything was for.' }
+    ],
+    resources: [
+      { icon: '📱', name: 'TalkToMeInKorean', desc: 'The gold standard for self-study Korean — free and brilliantly structured', url: 'https://talktomeinkorean.com' },
+      { icon: '📖', name: 'HowToStudyKorean.com', desc: 'Free in-depth grammar lessons — perfect for systematic minds', url: 'https://www.howtostudykorean.com' },
+      { icon: '📺', name: 'Viki & Netflix K-dramas', desc: 'Watch with Korean and English subs to build your ear', url: 'https://www.viki.com' },
+      { icon: '🎥', name: 'iTalki', desc: 'Native Korean tutors for real conversation practice', url: 'https://www.italki.com/teachers/korean' }
+    ],
+    twist: `Here's the secret about Korean: it will teach you how to listen to what isn't being said. Korean speakers communicate huge amounts through context, tone, and what's deliberately left out — a skill called <em>nunchi</em> that has no English equivalent. Once you learn it, you start noticing it everywhere. You'll catch subtext your peers walk past. You'll know when "I'm fine" means the opposite. Korean doesn't just give you a language. It tunes your attention.`
   }
 };
 
 // ── STATE ───────────────────────────────────────────────────
 let currentQ = 0;
-let scores = { ar: 0, zh: 0, ja: 0, es: 0, fr: 0, pt: 0 };
+let scores = { ar: 0, zh: 0, ja: 0, ko: 0, es: 0, fr: 0, pt: 0 };
 // breadth = how many questions contributed to each language's score.
 // Used as a tiebreaker so a language that resonated across many questions
 // beats one that only spiked on a single answer.
-let breadth = { ar: 0, zh: 0, ja: 0, es: 0, fr: 0, pt: 0 };
+let breadth = { ar: 0, zh: 0, ja: 0, ko: 0, es: 0, fr: 0, pt: 0 };
 let resultLang = null;
 
 // ── INIT ────────────────────────────────────────────────────
@@ -722,8 +757,8 @@ function showToast(msg) {
 // ── RETAKE ──────────────────────────────────────────────────
 function retakeQuiz() {
   currentQ = 0;
-  scores = { ar: 0, zh: 0, ja: 0, es: 0, fr: 0, pt: 0 };
-  breadth = { ar: 0, zh: 0, ja: 0, es: 0, fr: 0, pt: 0 };
+  scores = { ar: 0, zh: 0, ja: 0, ko: 0, es: 0, fr: 0, pt: 0 };
+  breadth = { ar: 0, zh: 0, ja: 0, ko: 0, es: 0, fr: 0, pt: 0 };
   resultLang = null;
 
   // If the URL was carrying a shared result, clean it so a fresh quiz

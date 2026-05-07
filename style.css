@@ -113,7 +113,7 @@ nav {
 
 /* Floating language symbols in background */
 #landing::after {
-  content: 'ع 字 あ Ñ é ç';
+  content: 'ع 字 あ 한 Ñ é ç';
   position: absolute;
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(120px, 20vw, 220px);
